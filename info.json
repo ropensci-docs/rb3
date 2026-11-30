@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "b6f4aedbb256dceea3574fff18da68ef45ef020d",
+    "author": "Wilson Freitas <wilson.freitas@gmail.com>",
+    "time": "2026-11-30T09:45:17Z",
+    "files": 5,
+    "merge": true,
+    "message": "Merge pull request #161 from wilsonfreitas/feat/reference-rates-b3-calendar\n\ntemplates: use the Brazil/B3 calendar in b3-reference-rates"
+  },
+  "repo": "https://github.com/ropensci/rb3",
+  "pkg": "rb3",
+  "time": "2026-11-30T10:05:42Z"
+}
